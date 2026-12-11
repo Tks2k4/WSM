@@ -48,3 +48,7 @@ endif()
 add_executable(wsm_graphics_fallback_tests wsm_graphics_fallback_tests.cpp)
 target_include_directories(wsm_graphics_fallback_tests PRIVATE ../src/wsm-runtime/include)
 add_test(NAME wsm_graphics_fallback_tests COMMAND wsm_graphics_fallback_tests)
+
+add_executable(wsm_host_timezone_tests wsm_host_timezone_tests.cpp)
+target_include_directories(wsm_host_timezone_tests PRIVATE ../src/wsm-runtime/include)
+add_test(NAME wsm_host_timezone_tests COMMAND wsm_host_timezone_tests)
